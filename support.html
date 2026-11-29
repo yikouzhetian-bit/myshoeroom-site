@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持 | Support — MyShoeRoom</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1c1e21;
+      --muted: #5f6672;
+      --accent: #0f766e;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #181b21;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #2dd4bf;
+        --border: #2a2f3a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 800px;
+      margin: 36px auto;
+      padding: 0 20px 48px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+    .topbar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .lang-switch a {
+      margin-left: 12px;
+      padding: 4px 10px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--card);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin: 0 0 8px; font-size: 26px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+    h2 {
+      font-size: 18px;
+      margin: 24px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-q { font-weight: 600; margin-top: 14px; }
+    .faq-a { color: var(--muted); margin: 4px 0 0; }
+    .contact-box {
+      margin-top: 18px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a href="./index.html">← MyShoeRoom</a>
+      <div class="lang-switch">
+        <a href="#zh">简体中文</a>
+        <a href="#en">English</a>
+      </div>
+    </div>
+
+    <section class="card" id="zh">
+      <h1>MyShoeRoom 技术支持</h1>
+      <p class="meta">如果您在使用过程中遇到任何问题，或有功能建议，欢迎随时联系我们。</p>
+
+      <div class="contact-box">
+        <strong>开发者支持邮箱：</strong>
+        <a href="mailto:nknkngo@icloud.com">nknkngo@icloud.com</a>
+        <div style="font-size: 13px; color: var(--muted); margin-top: 4px;">
+          反馈问题时，欢迎附带您的设备型号（如 iPhone / iPad）、iOS 版本及问题截图，我们会尽快回复。
+        </div>
+      </div>
+
+      <h2>常见问题（FAQ）</h2>
+
+      <div class="faq-q">1. 我的数据如何在 iPhone 和 iPad 之间同步？</div>
+      <p class="faq-a">
+        请确保两台设备登录了同一个 Apple 账户并开启了 iCloud Drive。在应用内进入「设置 → iCloud 同步」开启自动同步后，数据与照片会自动在您的设备间同步。
+      </p>
+
+      <div class="faq-q">2. 如何使用家庭共享功能？</div>
+      <p class="faq-a">
+        在「设置 → 家庭共享」中开启需要共享的居所并发送邀请链接给家人。家人点击链接并选择认领对应成员身份后，即可共同查看和管理共享居所内的物品。
+      </p>
+
+      <div class="faq-q">3. 如何切换应用界面语言？</div>
+      <p class="faq-a">
+        默认跟随系统语言。您也可以在「设置 → 语言」中随时切换简体中文、繁體中文（台灣/香港）、English、日本語或한국어，切换后立即生效。
+      </p>
+    </section>
+
+    <section class="card" id="en">
+      <h1>MyShoeRoom Support</h1>
+      <p class="meta">Need help or have feature suggestions? Feel free to reach out anytime.</p>
+
+      <div class="contact-box">
+        <strong>Developer Support Email:</strong>
+        <a href="mailto:nknkngo@icloud.com">nknkngo@icloud.com</a>
+        <div style="font-size: 13px; color: var(--muted); margin-top: 4px;">
+          When reporting an issue, please include your device model (iPhone / iPad), iOS version, and a brief description or screenshot.
+        </div>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-q">1. How do I sync my data between iPhone and iPad?</div>
+      <p class="faq-a">
+        Sign in to the same Apple Account on both devices with iCloud Drive enabled, then turn on auto-sync under Settings → iCloud Sync inside the app.
+      </p>
+
+      <div class="faq-q">2. How does Family Sharing work?</div>
+      <p class="faq-a">
+        Go to Settings → Family Sharing, enable sharing for the residences you want to share, and send the invite link to family members. Once accepted, they can claim their member profile and collaborate in real time.
+      </p>
+
+      <div class="faq-q">3. How do I change the app language?</div>
+      <p class="faq-a">
+        MyShoeRoom follows your system language by default. You can also switch immediately between English, Simplified Chinese, Traditional Chinese (TW/HK), Japanese, and Korean under Settings → Language.
+      </p>
+    </section>
+  </div>
+</body>
+</html>

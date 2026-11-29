@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyShoeRoom — 私人数字衣帽间 | Digital Wardrobe</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1c1e21;
+      --muted: #5f6672;
+      --accent: #0f766e;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #181b21;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #2dd4bf;
+        --border: #2a2f3a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+    a.btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .btn-title {
+      font-weight: 600;
+      font-size: 16px;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .btn-desc {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>MyShoeRoom</h1>
+      <p class="subtitle">你的私人数字衣帽间 · Your Private Digital Wardrobe for Shoes, Clothes, Bags & Daily Outfits</p>
+      <p>
+        MyShoeRoom 帮助您轻松管理鞋履、衣物、包包与配饰，支持多居所定位、智能穿搭推荐、iCloud 私有同步与家庭共享。所有数据均存储在您的设备与个人 iCloud 中。
+      </p>
+      <p style="color: var(--muted); font-size: 14px;">
+        MyShoeRoom helps you organize shoes, clothing, bags, and accessories across multiple residences, with weather-aware outfit logging, private iCloud sync, and optional Family Sharing via Apple CloudKit.
+      </p>
+      <div class="links">
+        <a class="btn" href="./privacy.html">
+          <div class="btn-title">隐私政策 / Privacy Policy</div>
+          <div class="btn-desc">了解权限使用与数据保护说明</div>
+        </a>
+        <a class="btn" href="./support.html">
+          <div class="btn-title">技术支持 / Support</div>
+          <div class="btn-desc">常见问题解答与开发者联系方式</div>
+        </a>
+      </div>
+    </div>
+    <footer>
+      Contact: <a href="mailto:nknkngo@icloud.com">nknkngo@icloud.com</a> · © 2026 MyShoeRoom
+    </footer>
+  </div>
+</body>
+</html>
