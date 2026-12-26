@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>妆序 · CosmOrder — 美妆护肤收纳与效期管理</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1c1e21;
+      --muted: #5f6672;
+      --accent: #c0566b;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --card: #181b21;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #f47292;
+        --border: #2a2f3a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .wrap { max-width: 760px; margin: 48px auto; padding: 0 20px 64px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px 32px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .subtitle { color: var(--muted); font-size: 16px; margin-bottom: 24px; }
+    .links { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>妆序 · CosmOrder</h1>
+      <p class="subtitle">美妆护肤品库存、开封效期（PAO）与多居所家庭共享管理工具</p>
+      <p>
+        为护肤、彩妆、香氛与身体护理打造的私人梳妆台档案。支持离线拍照识品牌、多居所智能归属、开封效期倒计时提醒、语音检索、iCloud 同步与家庭共享。
+      </p>
+      <p style="color: var(--muted); font-size: 14px;">
+        Your personal beauty &amp; skincare inventory, PAO expiry tracker, multi-residence organizer, and iCloud Family Sharing companion for iPhone &amp; iPad.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="./support.html">技术支持 / Support</a>
+        <a class="btn" href="./privacy.html">隐私政策 / Privacy Policy</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
